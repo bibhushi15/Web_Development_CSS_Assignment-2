@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="feedback.html">Feedback</a>
+</nav>
+<div class="page">
+<main class="main-content">
+<h1 class="center-text">Give Your Feedback</h1>
+<div class="section">
+<p class="highlight">Your feedback is <span class="emphasis">important</span> to me.</p>
+<form action="#" method="post">
+<label for="full_name">Full Name:</label><br>
+<input type="text" id="full_name" name="full_name" placeholder="Enter the Full Name" required><br><br>
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="email" placeholder="Enter your Email" required><br><br>
+<label>Rating Section:</label><br>
+<input type="radio" id="very_satisfied" name="rating" value="very_satisfied">
+<label for="very_satisfied">Very satisfied</label><br>
+<input type="radio" id="satisfied" name="rating" value="satisfied">
+<label for="satisfied">Satisfied</label><br>
+<input type="radio" id="neutral" name="rating" value="neutral">
+<label for="neutral">Neutral</label><br>
+<input type="radio" id="unsatisfied" name="rating" value="unsatisfied">
+<label for="unsatisfied">Unsatisfied</label><br><br>
+<label>Interest Section:</label><br>
+<input type="checkbox" name="interest" id="web_dev" value="web_dev">
+<label for="web_dev">Web Development</label><br>
+<input type="checkbox" name="interest" id="mobile_dev" value="mobile_dev">
+<label for="mobile_dev">Mobile Development</label><br>
+<input type="checkbox" name="interest" id="ai" value="ai">
+<label for="ai">AI & Machine Learning</label><br><br>
+<label for="country">Country:</label><br>
+<select id="country" name="country" required>
+<option value="" disabled selected>Select your country</option>
+<option value="nepal">Nepal</option>
+<option value="england">England</option>
+<option value="australia">Australia</option>
+<option value="india">India</option>
+</select><br><br>
+<label for="message">Message:</label><br>
+<textarea id="message" name="message" rows="5" cols="30" placeholder="Enter your message" required></textarea><br><br>
+<input type="submit" value="Submit">
+</form>
+</div>
+</main>
+</div>
+</body>
+</html>
